@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760">
+<defs>
+ <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#f4f7fb"/></linearGradient>
+ <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ed7629"/><stop offset="1" stop-color="#f5bd45"/></linearGradient>
+ <pattern id="lines" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M0 34L34 0" stroke="#ed7629" stroke-opacity=".08" stroke-width="2"/></pattern>
+</defs>
+<rect width="1200" height="760" fill="url(#paper)"/>
+<rect x="22" y="22" width="1156" height="716" rx="14" fill="none" stroke="url(#accent)" stroke-width="12"/>
+<rect x="42" y="42" width="1116" height="676" rx="9" fill="url(#lines)" stroke="#ed7629" stroke-opacity=".25" stroke-width="2"/>
+<path d="M42 42H280L42 280Z M1158 718H920L1158 480Z" fill="url(#accent)" opacity=".12"/>
+<circle cx="600" cy="155" r="55" fill="none" stroke="#ed7629" stroke-width="5" opacity=".8"/>
+<path d="M600 116l12 25 28 4-20 19 5 28-25-13-25 13 5-28-20-19 28-4z" fill="url(#accent)"/>
+<text x="600" y="270" text-anchor="middle" font-family="Arial,sans-serif" font-size="28" font-weight="700" letter-spacing="8" fill="#ed7629">CERTIFICATE</text>
+<text x="600" y="330" text-anchor="middle" font-family="Arial,sans-serif" font-size="22" fill="#6b7788">THIS CERTIFICATE IS PROUDLY PRESENTED TO</text>
+<text x="600" y="410" text-anchor="middle" font-family="Georgia,serif" font-size="48" font-style="italic" font-weight="700" fill="#263b59">Nabila Ahlisya Fatir</text>
+<path d="M350 435H850" stroke="#ed7629" stroke-width="2" opacity=".6"/>
+<text x="600" y="500" text-anchor="middle" font-family="Arial,sans-serif" font-size="27" font-weight="700" fill="#334b68">Young Entrepreneur Festival</text>
+<text x="600" y="550" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" letter-spacing="2" fill="#697b90">CERTIFICATE OF PARTICIPATION</text>
+<circle cx="245" cy="620" r="42" fill="none" stroke="#ed7629" stroke-width="4" opacity=".75"/>
+<circle cx="955" cy="620" r="42" fill="none" stroke="#ed7629" stroke-width="4" opacity=".75"/>
+<path d="M215 620h60M245 590v60M925 620h60M955 590v60" stroke="#ed7629" stroke-width="2" opacity=".6"/>
+<text x="600" y="645" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#8b99a9">TEMPORARY PREVIEW · REPLACE WITH ORIGINAL CERTIFICATE</text>
+</svg>
