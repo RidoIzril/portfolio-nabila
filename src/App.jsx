@@ -9,20 +9,20 @@ import sentimentImage from "./assets/sentiment.png";
 import excelLogo from "./assets/excel.png";
 import orangeLogo from "./assets/collab.png";
 import pythonLogo from "./assets/python.png";
-import branchParetoChart from "./assets/branch-pareto-chart.png";
-import branchGrowthChart from "./assets/branch-growth-chart.png";
-import regionalProductMix from "./assets/regional-product-mix.png";
-import iknDashboardInterface from "./assets/ikn-dashboard-interface.png";
-import iknDashboardCharts from "./assets/ikn-dashboard-charts.png";
-import iknDashboardWordcloud from "./assets/ikn-dashboard-wordcloud.png";
-import iknScreenDashboard from "./assets/ikn-screen-dashboard.png";
-import reconciliationFindingsCharts from "./assets/reconciliation-key-findings-charts.png";
-import certificatePlaceholder1 from "./assets/Sertif2.png";
-import certificatePlaceholder2 from "./assets/Sertif3.png";
-import certificatePlaceholder3 from "./assets/Sertif4.png";
-import certificatePlaceholder4 from "./assets/Sertif5.png";
-import certificatePlaceholder5 from "./assets/Sertif6.png";
-import certificatePlaceholder6 from "./assets/Sertif1.png";
+import branchParetoChart from "./assets/statistik1.png";
+import branchGrowthChart from "./assets/statistik2.png";
+import regionalProductMix from "./assets/pola.jpeg";
+import iknDashboardInterface from "./assets/public1.jpeg";
+import iknDashboardCharts from "./assets/public2.jpeg";
+import iknDashboardWordcloud from "./assets/public3.jpeg";
+import iknScreenDashboard from "./assets/public4.jpeg";
+import reconciliationFindingsCharts from "./assets/statistik3.png";
+import certificatePlaceholder1 from "./assets/sertifstudpen.png";
+import certificatePlaceholder2 from "./assets/sertifpresent.png";
+import certificatePlaceholder3 from "./assets/sertifept.png";
+import certificatePlaceholder4 from "./assets/sertifkahim.png";
+import certificatePlaceholder5 from "./assets/sertifaliansi.png";
+import certificatePlaceholder6 from "./assets/sertifenter.png";
 
 
 function App() {
@@ -971,7 +971,7 @@ useEffect(() => {
           rel="noopener noreferrer"
           className="cv-button"
         >
-          <strong>Click or scan this</strong>
+          <strong>Click QR or scan this</strong>
           <span>to see my curriculum vitae</span>
         </a>
 
@@ -1734,37 +1734,6 @@ useEffect(() => {
                   preserveAspectRatio="xMidYMid slice"
                 />
               </g>
-                <rect x="216" y="59" width="150" height="8" rx="4" fill="#244e7d" opacity=".9" />
-                <rect x="216" y="77" width="78" height="4" rx="2" fill="#9bb2cc" />
-                <g>
-                  <rect x="216" y="94" width="78" height="42" rx="5" fill="#fff" stroke="#dce8f6" />
-                  <rect x="302" y="94" width="78" height="42" rx="5" fill="#fff" stroke="#dce8f6" />
-                  <rect x="388" y="94" width="91" height="42" rx="5" fill="#fff" stroke="#dce8f6" />
-                  <rect x="224" y="103" width="25" height="4" rx="2" fill="#9bb2cc" />
-                  <rect x="224" y="114" width="42" height="10" rx="3" fill="#3478c8" opacity=".9" />
-                  <rect x="310" y="103" width="25" height="4" rx="2" fill="#9bb2cc" />
-                  <rect x="310" y="114" width="42" height="10" rx="3" fill="#3478c8" opacity=".9" />
-                  <rect x="396" y="103" width="32" height="4" rx="2" fill="#9bb2cc" />
-                  <rect x="396" y="114" width="48" height="10" rx="3" fill="#3478c8" opacity=".9" />
-                </g>
-                <rect x="216" y="146" width="164" height="99" rx="5" fill="#fff" stroke="#dce8f6" />
-                <rect x="389" y="146" width="90" height="99" rx="5" fill="#fff" stroke="#dce8f6" />
-                <path d="M228 222 L249 207 L268 212 L287 187 L307 194 L326 174 L348 182 L366 163" fill="none" stroke="#3478c8" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round" />
-                <path d="M228 222 L249 207 L268 212 L287 187 L307 194 L326 174 L348 182 L366 163 L366 232 L228 232 Z" fill="#9acbff" opacity=".2" />
-                <g fill="url(#ikn-blue-chart)">
-                  <rect x="401" y="204" width="9" height="26" rx="2" />
-                  <rect x="415" y="190" width="9" height="40" rx="2" />
-                  <rect x="429" y="178" width="9" height="52" rx="2" />
-                  <rect x="443" y="194" width="9" height="36" rx="2" />
-                  <rect x="457" y="168" width="9" height="62" rx="2" />
-                </g>
-                <g fill="#a8bdd4">
-                  <rect x="228" y="154" width="55" height="4" rx="2" />
-                  <rect x="401" y="154" width="42" height="4" rx="2" />
-                </g>
-              <path d="M314 31 Q325 27 336 31" stroke="#dce7f2" strokeWidth="2" fill="none" opacity=".8" />
-              <circle cx="320" cy="34" r="2.3" fill="#536b84" />
-              <path d="M126 273 L523 273" stroke="#71849a" strokeWidth="5" strokeLinecap="round" />
             </g>
 
             {/* Keyboard deck stays still while the screen opens */}
